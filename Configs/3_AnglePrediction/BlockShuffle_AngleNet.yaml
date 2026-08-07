@@ -1,0 +1,22 @@
+run:
+  enc_name: "Block_Shuffle"
+  enc_scale: 16
+  seed: 42
+
+data:
+  image_size: 304
+  num_workers: 4
+
+model:
+  name: AngleNet
+
+optim:
+  lr: 0.0001
+  weight_decay: 0.0
+  patience: 5
+
+train:
+  device: "cuda"
+  batch_size: 32
+  num_epochs: 50
+  log_every: 150

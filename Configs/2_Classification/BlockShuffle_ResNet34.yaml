@@ -1,0 +1,28 @@
+run:
+  enc_name: "Block_Shuffle"
+  enc_scale: 16
+  seed: 73
+
+data:
+  image_size: 416
+  num_workers: 4
+
+model:
+  name: ResNet34
+  num_classes: 15
+  dropout: 0.0
+
+optim:
+  lr: 0.0001
+  label_smoothing: 0.0
+  weight_decay: 0.0
+  scheduler: "MultistepLR"
+  milestones: [20, 50]
+  gamma: 0.1
+  patience: 5
+
+train:
+  device: "cuda"
+  batch_size: 64
+  num_epochs: 100
+  log_every: 150

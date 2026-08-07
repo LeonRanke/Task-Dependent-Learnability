@@ -1,0 +1,17 @@
+run:
+  enc_name: "Block_Shuffle"
+  enc_scale: 16
+  rotated: False
+  seed: 42
+
+data:
+  name: "Animals"
+  root_dir: "Data/plain/Animals_15"
+  num_workers: 4
+
+transform:
+  image_size: 416
+
+train:
+  device: "cuda"
+  batch_size: 64

@@ -1,0 +1,17 @@
+# Python
+**/__pycache__/
+.idea
+.vscode
+pyrightconfig.json
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Venv
+\venv_**
+
+
+# Created
+\Data
+\Keys
+\Runs
