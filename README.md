@@ -1,6 +1,8 @@
 # Beyond Classification: Task-Dependent Learnability under Privacy-Motivated Image Transformations
 
 [![code](https://img.shields.io/badge/Github-Code-keygen.svg?logo=github)](https://github.com/LeonRanke/Task-Dependent-Learnability.git)
+[![poster](https://img.shields.io/badge/Poster-PDF-red.svg?logo=adobeacrobatreader)](140x100_PFATCV_ECCV_2026_Poster_Ranke.pdf)
+
 
 Official repository for Beyond Classification: Task-Dependent Learnability under Privacy-Motivated Image Transformations.\
 *Accepted at ECCV 2026 PFATCV Workshop (Privacy, Fairness, Accountability and Transparency in Computer Vision)*
