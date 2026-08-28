@@ -1,8 +1,8 @@
 # Beyond Classification: Task-Dependent Learnability under Privacy-Motivated Image Transformations
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.27066-b31b1b.svg?logo=arxiv)](https://arxiv.org/abs/2608.27066)
 [![code](https://img.shields.io/badge/Github-Code-keygen.svg?logo=github)](https://github.com/LeonRanke/Task-Dependent-Learnability.git)
 [![poster](https://img.shields.io/badge/Poster-PDF-red.svg?logo=adobeacrobatreader)](140x100_PFATCV_ECCV_2026_Poster_Ranke.pdf)
-
 
 Official repository for Beyond Classification: Task-Dependent Learnability under Privacy-Motivated Image Transformations.\
 *Accepted at ECCV 2026 PFATCV Workshop (Privacy, Fairness, Accountability and Transparency in Computer Vision)*
@@ -78,6 +78,18 @@ Trains the jigsaw puzzle solver (JPDVT) on the transformed dataset produced by a
 ```bash
     python scripts/4_Jigsaw_Puzzle_Solving.py --config BlockShuffle_JPDVT
 ```
+
+## Citation
+
+```
+@article{ranke2026BeyondCLS,
+    title={Beyond Classification: Task-Dependent Learnability under Privacy-Motivated Image Transformations}, 
+    author={Leon Ranke and Wolfgang Hübner and Ronny Hug and Michael Arens and Jürgen Beyerer},
+    journal={arXiv preprint arXiv:2608.27066},
+    year={2026},
+}
+```
+
 
 ## Credits
 
